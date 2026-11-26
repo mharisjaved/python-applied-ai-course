@@ -118,6 +118,9 @@ from pathlib import Path
 output_dir = Path("output")
 notes_path = output_dir / "notes.txt"
 print(notes_path)                 # output/notes.txt (output\notes.txt on Windows)
+
+# Windows backslash equivalent (the Path expression above already works on Windows):
+# notes_path = Path(r"output\notes.txt")
 ```
 
 - `/` between paths **joins** them. It is not division: Python picks the right separator for the computer.

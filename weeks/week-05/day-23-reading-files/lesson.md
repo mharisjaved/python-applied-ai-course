@@ -58,6 +58,10 @@ you leave the reading room (the indented block).
 with open("data/class_diary.txt", encoding="utf-8") as diary_file:
     text = diary_file.read()
 print(text)
+
+# Windows backslash equivalent (the forward-slash path above also works on Windows):
+# with open(r"data\class_diary.txt", encoding="utf-8") as diary_file:
+#     text = diary_file.read()
 ```
 
 Walk through the table in demo section 2: `open(...)` connects, `encoding="utf-8"` decodes, `with ... as name`

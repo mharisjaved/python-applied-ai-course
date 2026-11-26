@@ -99,6 +99,12 @@ missing file (`No marks file for 2025 yet.`). Mention that for dictionaries `.ge
 `show_first_line(path)` (demo section 4) prints `data/marks.txt: Asha,78` then `Finished checking data/marks.txt`,
 and for a missing file `data/marks_2025.txt: not found` then `Finished checking ...`.
 
+```python
+# Windows backslash equivalents (the forward-slash paths above also work on Windows):
+# show_first_line(r"data\marks.txt")
+# show_first_line(r"data\marks_2025.txt")
+```
+
 Why `else` at all? To keep the `try` block **small**, containing only the line that can fail. Otherwise a bug in
 the "success" code could be mistaken for the error we meant to catch. Do not oversell `finally`: `with` already
 closes files. Use it for "always do this" steps (a log line, a counter).
